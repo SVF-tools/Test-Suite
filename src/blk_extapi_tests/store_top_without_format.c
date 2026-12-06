@@ -19,7 +19,7 @@ int main(void)
     int x, y;
     struct S s;
     s.p = &x;
-    fill_unknown("%d", (int *)((char *)&s + 8));
+    fill_unknown("%d", (int *)&s.p);
     int *q = s.p;
     MAYALIAS(q, &x);
     MAYALIAS(q, &y);
