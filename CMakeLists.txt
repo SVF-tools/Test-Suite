@@ -627,6 +627,33 @@ foreach(filename ${ae_overflow_files})
       PROPERTIES
         PASS_REGULAR_EXPRESSION "allocate size : \\[0, \\+oo\\], access size : \\[4, 4\\]")
   endif()
+
+  # SVF#1891: ae -overflow exits 0 even when an LLVM memcpy/memmove/memset
+  # overflow is missed, so require the overflow report itself.
+  if (basename STREQUAL "llvm_memcpy_overflow.c.bc" OR
+      basename STREQUAL "llvm_memmove_overflow.c.bc" OR
+      basename STREQUAL "llvm_memset_overflow.c.bc")
+    set_tests_properties(
+      ae_overflow_tests/${filename}
+      ae_recursion_tests/${filename}-widen-narrow
+      ae_semi_sparse/overflow/${basename}
+      ae_semi_sparse/recursion_from_overflow/${basename}-widen-narrow
+      ae_full_sparse/overflow/${basename}
+      ae_full_sparse/recursion_from_overflow/${basename}-widen-narrow
+      PROPERTIES
+        PASS_REGULAR_EXPRESSION "Buffer Overflow")
+  endif()
+  if (basename STREQUAL "llvm_memcpy_safe.c.bc")
+    set_tests_properties(
+      ae_overflow_tests/${filename}
+      ae_recursion_tests/${filename}-widen-narrow
+      ae_semi_sparse/overflow/${basename}
+      ae_semi_sparse/recursion_from_overflow/${basename}-widen-narrow
+      ae_full_sparse/overflow/${basename}
+      ae_full_sparse/recursion_from_overflow/${basename}-widen-narrow
+      PROPERTIES
+        FAIL_REGULAR_EXPRESSION "Buffer Overflow")
+  endif()
 endforeach()
 
 # ae_nullptr_deref tests (ctest -R ae_nullptr_deref_tests -VV) + semi/full-sparse
