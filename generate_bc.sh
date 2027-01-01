@@ -112,16 +112,17 @@ for td in $test_dirs; do
     echo "$0:        to '$bc_f'"
 
     ########
-    # Check if this test requires the MSVC ABI target
+    # Check if this test requires a specific target triple
     ########
     target_arg=""
     case "$filename" in
         msvc_*)
             target_arg="-target x86_64-pc-windows-msvc"
             ;;
-        llvm_memcpy_overflow_i32.c|llvm_memcpy_safe_i32.c|llvm_memmove_overflow_i32.c|llvm_memmove_safe_i32.c|llvm_memset_overflow_i32.c|llvm_memset_safe_i32.c)
-            # A 32-bit target emits memory intrinsics with i32 lengths.
-            # These tests use compiler builtins and need no 32-bit libc headers.
+        llvm_mem*_i32.c)
+            # On 64-bit hosts (64-bit size_t), clang lowers memcpy/memmove/memset to
+            # *.i64 intrinsics; a 32-bit target is required to emit the *.i32 variants.
+            # These tests use compiler builtins so no 32-bit libc headers are needed.
             if [ "$td" = "ae_overflow_tests" ]; then
                 target_arg="-target i386-unknown-linux-gnu"
             fi
