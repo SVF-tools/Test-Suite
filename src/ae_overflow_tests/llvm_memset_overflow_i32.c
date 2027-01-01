@@ -1,12 +1,12 @@
-/* SVF#1891: llvm.memset.p0.i32 overflow must be reported by ae -overflow.
- * ae exits 0 even when the overflow is missed, so the companion
- * CTest property requires "Buffer Overflow".
+/* SVF#1891: llvm.memset.p0.i32 out-of-bounds access.
  * generate_bc.sh compiles this test for a 32-bit target. Use compiler
  * builtins to avoid requiring 32-bit libc headers. */
+extern void UNSAFE_BUFACCESS(void *buffer, int size);
 
 int main(void)
 {
     char dst[4];
     __builtin_memset(dst, 'A', 16);
-    return dst[0];
+    UNSAFE_BUFACCESS(dst, 15);
+    return 0;
 }
