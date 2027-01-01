@@ -13,8 +13,12 @@ target triple = "x86_64-unknown-linux-gnu"
 @s1 = dso_local global %struct.S { i32 0, i32 0, ptr @g1 }, align 8
 @g2 = dso_local global i32 0, align 4
 @s2 = dso_local global %struct.S { i32 0, i32 0, ptr @g2 }, align 8
+@partial_src = dso_local global %struct.S { i32 0, i32 0, ptr @g1 }, align 8
+@bcopy_src = dso_local global %struct.D { ptr null, ptr @g1 }, align 8
+@bcopy_dst = dso_local global %struct.D { ptr null, ptr @g2 }, align 8
 @d1 = dso_local global %struct.D zeroinitializer, align 8
 @d2 = dso_local global %struct.D zeroinitializer, align 8
+@partial_dst = dso_local global %struct.D zeroinitializer, align 8
 
 ; Function Attrs: noinline nounwind optnone uwtable
 define dso_local void @MUSTALIAS(ptr noundef %p, ptr noundef %q) #0 {
@@ -150,7 +154,7 @@ entry:
 declare i32 @getchar() #1
 
 ; Function Attrs: noinline nounwind optnone uwtable
-define dso_local i32 @main() #0 {
+define dso_local i32 @main() #2 {
 entry:
   %retval = alloca i32, align 4
   %c = alloca i32, align 4
@@ -159,13 +163,15 @@ entry:
   call void @llvm.memcpy.p0.p0.i64(ptr align 8 @d1, ptr align 8 @s1, i64 16, i1 false)
   %0 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @d1, i32 0, i32 1), align 8
   call void @MAYALIAS(ptr noundef %0, ptr noundef @g1)
+  %1 = load ptr, ptr @d1, align 8
+  call void @NOALIAS(ptr noundef %1, ptr noundef @g1)
   br label %while.cond
 
 while.cond:                                       ; preds = %while.body, %entry
-  %1 = load i32, ptr %c, align 4
-  %inc = add nsw i32 %1, 1
+  %2 = load i32, ptr %c, align 4
+  %inc = add nsw i32 %2, 1
   store i32 %inc, ptr %c, align 4
-  %call = call ptr @memchr(ptr noundef @s2, i32 noundef %inc, i64 noundef 16) #5
+  %call = call ptr @memchr(ptr noundef @s2, i32 noundef %inc, i64 noundef 16) #6
   %tobool = icmp ne ptr %call, null
   br i1 %tobool, label %while.body, label %while.end
 
@@ -173,29 +179,43 @@ while.body:                                       ; preds = %while.cond
   br label %while.cond, !llvm.loop !6
 
 while.end:                                        ; preds = %while.cond
-  %2 = load i32, ptr %c, align 4
-  %call1 = call ptr @memccpy(ptr noundef @d2, ptr noundef @s2, i32 noundef %2, i64 noundef 16) #6
-  %3 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @d2, i32 0, i32 1), align 8
-  call void @MAYALIAS(ptr noundef %3, ptr noundef @g2)
+  %3 = load i32, ptr %c, align 4
+  %call1 = call ptr @memccpy(ptr noundef @d2, ptr noundef @s2, i32 noundef %3, i64 noundef 16) #7
+  %4 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @d2, i32 0, i32 1), align 8
+  call void @MAYALIAS(ptr noundef %4, ptr noundef @g2)
+  %5 = load ptr, ptr @d2, align 8
+  call void @NOALIAS(ptr noundef %5, ptr noundef @g2)
+  call void @llvm.memcpy.p0.p0.i64(ptr align 8 @partial_dst, ptr align 8 @partial_src, i64 8, i1 false)
+  %6 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @partial_dst, i32 0, i32 1), align 8
+  call void @NOALIAS(ptr noundef %6, ptr noundef @g1)
+  call void @bcopy(ptr noundef @bcopy_src, ptr noundef @bcopy_dst, i64 noundef 16) #7
+  %7 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @bcopy_dst, i32 0, i32 1), align 8
+  call void @MAYALIAS(ptr noundef %7, ptr noundef @g1)
+  %8 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @bcopy_src, i32 0, i32 1), align 8
+  call void @NOALIAS(ptr noundef %8, ptr noundef @g2)
   ret i32 0
 }
 
 ; Function Attrs: nocallback nofree nounwind willreturn memory(argmem: readwrite)
-declare void @llvm.memcpy.p0.p0.i64(ptr noalias writeonly captures(none), ptr noalias readonly captures(none), i64, i1 immarg) #2
+declare void @llvm.memcpy.p0.p0.i64(ptr noalias writeonly captures(none), ptr noalias readonly captures(none), i64, i1 immarg) #3
 
 ; Function Attrs: nounwind willreturn memory(read)
-declare ptr @memchr(ptr noundef, i32 noundef, i64 noundef) #3
+declare ptr @memchr(ptr noundef, i32 noundef, i64 noundef) #4
 
 ; Function Attrs: nounwind
-declare ptr @memccpy(ptr noundef, ptr noundef, i32 noundef, i64 noundef) #4
+declare ptr @memccpy(ptr noundef, ptr noundef, i32 noundef, i64 noundef) #5
+
+; Function Attrs: nounwind
+declare void @bcopy(ptr noundef, ptr noundef, i64 noundef) #5
 
 attributes #0 = { noinline nounwind optnone uwtable "frame-pointer"="all" "min-legal-vector-width"="0" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
 attributes #1 = { "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
-attributes #2 = { nocallback nofree nounwind willreturn memory(argmem: readwrite) }
-attributes #3 = { nounwind willreturn memory(read) "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
-attributes #4 = { nounwind "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
-attributes #5 = { nounwind willreturn memory(read) }
-attributes #6 = { nounwind }
+attributes #2 = { noinline nounwind optnone uwtable "frame-pointer"="all" "min-legal-vector-width"="0" "no-builtin-bcopy" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
+attributes #3 = { nocallback nofree nounwind willreturn memory(argmem: readwrite) }
+attributes #4 = { nounwind willreturn memory(read) "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
+attributes #5 = { nounwind "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
+attributes #6 = { nounwind willreturn memory(read) }
+attributes #7 = { nounwind }
 
 !llvm.module.flags = !{!0, !1, !2, !3, !4}
 !llvm.ident = !{!5}
