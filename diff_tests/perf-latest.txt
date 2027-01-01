@@ -1,10 +1,10 @@
-Start testing: Jan 01 05:46 UTC
+Start testing: Jan 01 06:42 UTC
 ----------------------------------------------------------
-1624/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
-1624/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
+1624/2995 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
+1624/2995 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/dc.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" start time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" start time: Jan 01 06:42 UTC
 Output:
 ----------------------------------------------------------
 
@@ -40,9 +40,9 @@ TotalSVFStmts       8876
 VarArrayObj         9
 VarStructObj        57
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.014391
-PAGTime             0.036657
-SymbolTableTime     0.003575
+LLVMIRTime          0.018765
+PAGTime             0.042626
+SymbolTableTime     0.004319
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -69,11 +69,11 @@ AvgTopLvlPtsSize    2.56833
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    11616
+MemoryUsageVmrss    11680
 MemoryUsageVmsize   11240
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.02902
+TotalTime           0.037062
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       918
@@ -145,11 +145,11 @@ PreemptiveIntersections  142
 ################ (program : dc.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      1.63111
-GenMUCHITime        0.002436
-GenRegionTime       0.009065
-InsertPHITime       0.000642
-SSARenameTime       0.001798
-TotalMSSATime       0.014211
+GenMUCHITime        0.002836
+GenRegionTime       0.010771
+InsertPHITime       0.000706
+SSARenameTime       0.001966
+TotalMSSATime       0.016624
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        247
 CSChiNode           1020
@@ -172,13 +172,13 @@ StoreHasChi         529
 *********SVFG Statistics***************
 ################ (program : dc.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.00277
+ATNodeTime          0.003708
 AvgWeight           1.56085
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.005464
+ConnIndEdgeTime     0.006424
 OptTime             0
 TLNodeTime          0
-TotalTime           0.008238
+TotalTime           0.010138
 ----------------Numbers stats----------------------------
 ActualIn            1879
 ActualOut           1020
@@ -242,20 +242,20 @@ DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    3676
-MemoryUsageVmsize   84224
+MemoryUsageVmrss    3684
+MemoryUsageVmsize   84228
 PhiTime             0
-PrelabelingTime     0.00035
+PrelabelingTime     0.00054
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.017031
+SolveTime           0.019979
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.058669
+TotalTime           0.074455
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.009722
+meldLabelingTime    0.012563
 ----------------Numbers stats----------------------------
 CopysNum            46
 DummyFieldPtrs      32
@@ -312,18 +312,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   0.27 sec
+Test time =   0.33 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" end time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" end time: Jan 01 06:42 UTC
 "diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-1625/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
-1625/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
+1625/2995 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
+1625/2995 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/bc.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" start time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" start time: Jan 01 06:42 UTC
 Output:
 ----------------------------------------------------------
 
@@ -359,9 +359,9 @@ TotalSVFStmts       14441
 VarArrayObj         15
 VarStructObj        16
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.020186
-PAGTime             0.062774
-SymbolTableTime     0.00628
+LLVMIRTime          0.025898
+PAGTime             0.075674
+SymbolTableTime     0.007908
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -388,11 +388,11 @@ AvgTopLvlPtsSize    5.88788
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    17964
-MemoryUsageVmsize   17668
+MemoryUsageVmrss    18028
+MemoryUsageVmsize   17672
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.052631
+TotalTime           0.069326
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       1351
@@ -464,11 +464,11 @@ PreemptiveIntersections  448
 ################ (program : bc.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      2.13488
-GenMUCHITime        0.004058
-GenRegionTime       0.016285
-InsertPHITime       0.000908
-SSARenameTime       0.002867
-TotalMSSATime       0.02441
+GenMUCHITime        0.004842
+GenRegionTime       0.021323
+InsertPHITime       0.001078
+SSARenameTime       0.003125
+TotalMSSATime       0.030806
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        387
 CSChiNode           1618
@@ -491,13 +491,13 @@ StoreHasChi         738
 *********SVFG Statistics***************
 ################ (program : bc.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.004265
+ATNodeTime          0.00564
 AvgWeight           2.7945
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.009049
+ConnIndEdgeTime     0.012101
 OptTime             0
 TLNodeTime          0
-TotalTime           0.013319
+TotalTime           0.017747
 ----------------Numbers stats----------------------------
 ActualIn            3364
 ActualOut           1618
@@ -561,20 +561,20 @@ DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    4652
+MemoryUsageVmrss    4644
 MemoryUsageVmsize   84116
 PhiTime             0
-PrelabelingTime     0.000569
+PrelabelingTime     0.000899
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.024527
+SolveTime           0.032913
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.112758
+TotalTime           0.160388
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.020371
+meldLabelingTime    0.027641
 ----------------Numbers stats----------------------------
 CopysNum            29
 DummyFieldPtrs      40
@@ -631,18 +631,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   0.50 sec
+Test time =   0.67 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" end time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" end time: Jan 01 06:42 UTC
 "diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-1626/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
-1626/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
+1626/2995 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
+1626/2995 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/libbz2.so.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" start time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" start time: Jan 01 06:42 UTC
 Output:
 ----------------------------------------------------------
 
@@ -678,9 +678,9 @@ TotalSVFStmts       23867
 VarArrayObj         29
 VarStructObj        4
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.024405
-PAGTime             0.088776
-SymbolTableTime     0.005392
+LLVMIRTime          0.032498
+PAGTime             0.119635
+SymbolTableTime     0.006565
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -707,11 +707,11 @@ AvgTopLvlPtsSize    7.20544
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    27820
+MemoryUsageVmrss    27884
 MemoryUsageVmsize   27364
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.083451
+TotalTime           0.110356
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       867
@@ -783,11 +783,11 @@ PreemptiveIntersections  248
 ################ (program : libbz2.so.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      1.32955
-GenMUCHITime        0.003271
-GenRegionTime       0.008831
-InsertPHITime       0.000316
-SSARenameTime       0.002962
-TotalMSSATime       0.015542
+GenMUCHITime        0.003603
+GenRegionTime       0.011676
+InsertPHITime       0.00035
+SSARenameTime       0.002904
+TotalMSSATime       0.018714
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        156
 CSChiNode           63
@@ -810,13 +810,13 @@ StoreHasChi         288
 *********SVFG Statistics***************
 ################ (program : libbz2.so.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.000716
+ATNodeTime          0.000842
 AvgWeight           2.38006
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.00235
+ConnIndEdgeTime     0.002943
 OptTime             0
 TLNodeTime          0
-TotalTime           0.00307
+TotalTime           0.00379
 ----------------Numbers stats----------------------------
 ActualIn            222
 ActualOut           63
@@ -880,20 +880,20 @@ DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    4760
-MemoryUsageVmsize   85140
+MemoryUsageVmrss    4764
+MemoryUsageVmsize   85144
 PhiTime             0
-PrelabelingTime     0.000313
+PrelabelingTime     0.0004
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.024001
+SolveTime           0.030979
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.23897
+TotalTime           0.345881
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.006145
+meldLabelingTime    0.007802
 ----------------Numbers stats----------------------------
 CopysNum            4
 DummyFieldPtrs      2
@@ -950,18 +950,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   0.78 sec
+Test time =   1.06 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" end time: Jan 01 05:46 UTC
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" time elapsed: 00:00:00
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" end time: Jan 01 06:42 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-1627/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
-1627/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
+1627/2995 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
+1627/2995 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/bunzip2.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" start time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" start time: Jan 01 06:42 UTC
 Output:
 ----------------------------------------------------------
 
@@ -997,9 +997,9 @@ TotalSVFStmts       26915
 VarArrayObj         43
 VarStructObj        16
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.02782
-PAGTime             0.102261
-SymbolTableTime     0.006754
+LLVMIRTime          0.037901
+PAGTime             0.139847
+SymbolTableTime     0.008705
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -1026,11 +1026,11 @@ AvgTopLvlPtsSize    11.4179
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    32800
+MemoryUsageVmrss    32868
 MemoryUsageVmsize   32392
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.107077
+TotalTime           0.147429
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       1272
@@ -1102,11 +1102,11 @@ PreemptiveIntersections  334
 ################ (program : bunzip2.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      1.67224
-GenMUCHITime        0.003837
-GenRegionTime       0.013514
-InsertPHITime       0.000524
-SSARenameTime       0.003545
-TotalMSSATime       0.02166
+GenMUCHITime        0.004772
+GenRegionTime       0.016852
+InsertPHITime       0.000648
+SSARenameTime       0.003775
+TotalMSSATime       0.026359
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        230
 CSChiNode           263
@@ -1129,13 +1129,13 @@ StoreHasChi         405
 *********SVFG Statistics***************
 ################ (program : bunzip2.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.001636
+ATNodeTime          0.002016
 AvgWeight           3.14076
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.004
+ConnIndEdgeTime     0.005429
 OptTime             0
 TLNodeTime          0
-TotalTime           0.00564
+TotalTime           0.00745
 ----------------Numbers stats----------------------------
 ActualIn            699
 ActualOut           263
@@ -1199,20 +1199,20 @@ DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    5556
+MemoryUsageVmrss    5552
 MemoryUsageVmsize   85288
 PhiTime             0
-PrelabelingTime     0.000427
+PrelabelingTime     0.00053
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.03712
+SolveTime           0.049938
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.284864
+TotalTime           0.41091
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.011795
+meldLabelingTime    0.014951
 ----------------Numbers stats----------------------------
 CopysNum            13
 DummyFieldPtrs      16
@@ -1253,9 +1253,9 @@ TotalVersions       14364
 ################ (program : bunzip2.bc)###############
 UniquePointsToSets       1056
 TotalUnions              179678
-PropertyUnions           151173
+PropertyUnions           151163
 UniqueUnions             128
-LookupUnions             28175
+LookupUnions             28185
 PreemptiveUnions         202
 TotalComplements         0
 PropertyComplements      0
@@ -1269,18 +1269,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   0.92 sec
+Test time =   1.27 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" end time: Jan 01 05:46 UTC
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" time elapsed: 00:00:00
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" end time: Jan 01 06:42 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-1628/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
-1628/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
+1628/2995 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
+1628/2995 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/htop.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" start time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" start time: Jan 01 06:42 UTC
 Output:
 ----------------------------------------------------------
 vcall gep idx not constantint
@@ -1317,9 +1317,9 @@ TotalSVFStmts       35701
 VarArrayObj         97
 VarStructObj        51
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.041274
-PAGTime             0.151011
-SymbolTableTime     0.013306
+LLVMIRTime          0.052442
+PAGTime             0.192396
+SymbolTableTime     0.017089
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -1346,11 +1346,11 @@ AvgTopLvlPtsSize    47.2146
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    84144
+MemoryUsageVmrss    84208
 MemoryUsageVmsize   83796
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.501155
+TotalTime           0.630167
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       4601
@@ -1412,9 +1412,9 @@ UniqueComplements        348
 LookupComplements        4091
 PreemptiveComplements    348
 TotalIntersections       52762
-PropertyIntersections    52041
-UniqueIntersections      7
-LookupIntersections      14
+PropertyIntersections    52047
+UniqueIntersections      6
+LookupIntersections      9
 PreemptiveIntersections  700
 #######################################################
 
@@ -1422,11 +1422,11 @@ PreemptiveIntersections  700
 ################ (program : htop.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      3.78809
-GenMUCHITime        0.011939
-GenRegionTime       0.137675
-InsertPHITime       0.00146
-SSARenameTime       0.005243
-TotalMSSATime       0.157307
+GenMUCHITime        0.015456
+GenRegionTime       0.183776
+InsertPHITime       0.001775
+SSARenameTime       0.005524
+TotalMSSATime       0.207822
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        464
 CSChiNode           1873
@@ -1449,13 +1449,13 @@ StoreHasChi         1521
 *********SVFG Statistics***************
 ################ (program : htop.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.009361
+ATNodeTime          0.011687
 AvgWeight           13.9726
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.0273
+ConnIndEdgeTime     0.034569
 OptTime             0
 TLNodeTime          0
-TotalTime           0.036666
+TotalTime           0.046263
 ----------------Numbers stats----------------------------
 ActualIn            3138
 ActualOut           1873
@@ -1519,20 +1519,20 @@ DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    32768
-MemoryUsageVmsize   100308
+MemoryUsageVmrss    32772
+MemoryUsageVmsize   100312
 PhiTime             0
-PrelabelingTime     0.002769
+PrelabelingTime     0.00322
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.345934
+SolveTime           0.433591
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.829958
+TotalTime           1.12174
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.169592
+meldLabelingTime    0.245593
 ----------------Numbers stats----------------------------
 CopysNum            36
 DummyFieldPtrs      153
@@ -1589,18 +1589,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   2.35 sec
+Test time =   3.08 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" end time: Jan 01 05:46 UTC
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" time elapsed: 00:00:02
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" end time: Jan 01 06:42 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" time elapsed: 00:00:03
 ----------------------------------------------------------
 
-1629/2971 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
-1629/2971 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
+1629/2995 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
+1629/2995 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-ander" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/libcurl.so.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" start time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" start time: Jan 01 06:42 UTC
 Output:
 ----------------------------------------------------------
 
@@ -1636,9 +1636,9 @@ TotalSVFStmts       152794
 VarArrayObj         222
 VarStructObj        199
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.119884
-PAGTime             0.892428
-SymbolTableTime     0.048219
+LLVMIRTime          0.147967
+PAGTime             1.12261
+SymbolTableTime     0.058338
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -1665,11 +1665,11 @@ AvgTopLvlPtsSize    111.145
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    563476
-MemoryUsageVmsize   562868
+MemoryUsageVmrss    563536
+MemoryUsageVmsize   562872
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           6.53686
+TotalTime           7.71527
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       12172
@@ -1737,18 +1737,18 @@ LookupIntersections      9724
 PreemptiveIntersections  10163
 #######################################################
 <end of output>
-Test time =   9.24 sec
+Test time =  10.83 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" end time: Jan 01 05:46 UTC
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" time elapsed: 00:00:09
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" end time: Jan 01 06:43 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" time elapsed: 00:00:10
 ----------------------------------------------------------
 
-1630/2971 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
-1630/2971 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
+1630/2995 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
+1630/2995 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-ander" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/bash.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" start time: Jan 01 05:46 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" start time: Jan 01 06:43 UTC
 Output:
 ----------------------------------------------------------
 
@@ -1784,9 +1784,9 @@ TotalSVFStmts       207923
 VarArrayObj         163
 VarStructObj        463
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.24977
-PAGTime             1.46647
-SymbolTableTime     0.091227
+LLVMIRTime          0.303533
+PAGTime             1.72396
+SymbolTableTime     0.120076
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -1813,11 +1813,11 @@ AvgTopLvlPtsSize    202.636
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    930408
-MemoryUsageVmsize   929720
+MemoryUsageVmrss    930468
+MemoryUsageVmsize   929756
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           7.96503
+TotalTime           10.1692
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       17604
@@ -1885,11 +1885,11 @@ LookupIntersections      8
 PreemptiveIntersections  931
 #######################################################
 <end of output>
-Test time =  12.38 sec
+Test time =  15.23 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" end time: Jan 01 05:46 UTC
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" time elapsed: 00:00:12
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" end time: Jan 01 06:43 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" time elapsed: 00:00:15
 ----------------------------------------------------------
 
-End testing: Jan 01 05:46 UTC
+End testing: Jan 01 06:43 UTC
