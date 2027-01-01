@@ -119,6 +119,13 @@ for td in $test_dirs; do
         msvc_*)
             target_arg="-target x86_64-pc-windows-msvc"
             ;;
+        llvm_memcpy_overflow_i32.c|llvm_memcpy_safe_i32.c|llvm_memmove_overflow_i32.c|llvm_memmove_safe_i32.c|llvm_memset_overflow_i32.c|llvm_memset_safe_i32.c)
+            # A 32-bit target emits memory intrinsics with i32 lengths.
+            # These tests use compiler builtins and need no 32-bit libc headers.
+            if [ "$td" = "ae_overflow_tests" ]; then
+                target_arg="-target i386-unknown-linux-gnu"
+            fi
+            ;;
     esac
 
     ########

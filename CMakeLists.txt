@@ -632,7 +632,10 @@ foreach(filename ${ae_overflow_files})
   # overflow is missed, so require the overflow report itself.
   if (basename STREQUAL "llvm_memcpy_overflow.c.bc" OR
       basename STREQUAL "llvm_memmove_overflow.c.bc" OR
-      basename STREQUAL "llvm_memset_overflow.c.bc")
+      basename STREQUAL "llvm_memset_overflow.c.bc" OR
+      basename STREQUAL "llvm_memcpy_overflow_i32.c.bc" OR
+      basename STREQUAL "llvm_memmove_overflow_i32.c.bc" OR
+      basename STREQUAL "llvm_memset_overflow_i32.c.bc")
     set_tests_properties(
       ae_overflow_tests/${filename}
       ae_recursion_tests/${filename}-widen-narrow
@@ -643,7 +646,10 @@ foreach(filename ${ae_overflow_files})
       PROPERTIES
         PASS_REGULAR_EXPRESSION "Buffer Overflow")
   endif()
-  if (basename STREQUAL "llvm_memcpy_safe.c.bc")
+  if (basename STREQUAL "llvm_memcpy_safe.c.bc" OR
+      basename STREQUAL "llvm_memcpy_safe_i32.c.bc" OR
+      basename STREQUAL "llvm_memmove_safe_i32.c.bc" OR
+      basename STREQUAL "llvm_memset_safe_i32.c.bc")
     set_tests_properties(
       ae_overflow_tests/${filename}
       ae_recursion_tests/${filename}-widen-narrow
