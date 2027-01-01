@@ -5,6 +5,8 @@ target triple = "x86_64-unknown-linux-gnu"
 
 %struct.S = type { i32, i32, ptr }
 %struct.D = type { ptr, ptr }
+%struct.Outer = type { %struct.Inner, ptr }
+%struct.Inner = type { i32 }
 
 @.str = private unnamed_addr constant [2 x i8] c"\0A\00", align 1
 @.str.1 = private unnamed_addr constant [4 x i8] c"%s\0A\00", align 1
@@ -19,6 +21,8 @@ target triple = "x86_64-unknown-linux-gnu"
 @d1 = dso_local global %struct.D zeroinitializer, align 8
 @d2 = dso_local global %struct.D zeroinitializer, align 8
 @partial_dst = dso_local global %struct.D zeroinitializer, align 8
+@gp = dso_local global ptr null, align 8
+@__const.main.g_table = private unnamed_addr constant <{ %struct.Outer, { %struct.Inner, [4 x i8], ptr } }> <{ %struct.Outer zeroinitializer, { %struct.Inner, [4 x i8], ptr } { %struct.Inner zeroinitializer, [4 x i8] zeroinitializer, ptr @gp } }>, align 16
 
 ; Function Attrs: noinline nounwind optnone uwtable
 define dso_local void @MUSTALIAS(ptr noundef %p, ptr noundef %q) #0 {
@@ -158,6 +162,9 @@ define dso_local i32 @main() #2 {
 entry:
   %retval = alloca i32, align 4
   %c = alloca i32, align 4
+  %g_table = alloca [2 x %struct.Outer], align 16
+  %src = alloca %struct.S, align 8
+  %dst = alloca %struct.D, align 8
   store i32 0, ptr %retval, align 4
   store i32 0, ptr %c, align 4
   call void @llvm.memcpy.p0.p0.i64(ptr align 8 @d1, ptr align 8 @s1, i64 16, i1 false)
@@ -171,7 +178,7 @@ while.cond:                                       ; preds = %while.body, %entry
   %2 = load i32, ptr %c, align 4
   %inc = add nsw i32 %2, 1
   store i32 %inc, ptr %c, align 4
-  %call = call ptr @memchr(ptr noundef @s2, i32 noundef %inc, i64 noundef 16) #6
+  %call = call ptr @memchr(ptr noundef @s2, i32 noundef %inc, i64 noundef 16) #7
   %tobool = icmp ne ptr %call, null
   br i1 %tobool, label %while.body, label %while.end
 
@@ -180,7 +187,7 @@ while.body:                                       ; preds = %while.cond
 
 while.end:                                        ; preds = %while.cond
   %3 = load i32, ptr %c, align 4
-  %call1 = call ptr @memccpy(ptr noundef @d2, ptr noundef @s2, i32 noundef %3, i64 noundef 16) #7
+  %call1 = call ptr @memccpy(ptr noundef @d2, ptr noundef @s2, i32 noundef %3, i64 noundef 16) #8
   %4 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @d2, i32 0, i32 1), align 8
   call void @MAYALIAS(ptr noundef %4, ptr noundef @g2)
   %5 = load ptr, ptr @d2, align 8
@@ -188,11 +195,24 @@ while.end:                                        ; preds = %while.cond
   call void @llvm.memcpy.p0.p0.i64(ptr align 8 @partial_dst, ptr align 8 @partial_src, i64 8, i1 false)
   %6 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @partial_dst, i32 0, i32 1), align 8
   call void @NOALIAS(ptr noundef %6, ptr noundef @g1)
-  call void @bcopy(ptr noundef @bcopy_src, ptr noundef @bcopy_dst, i64 noundef 16) #7
+  call void @bcopy(ptr noundef @bcopy_src, ptr noundef @bcopy_dst, i64 noundef 16) #8
   %7 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @bcopy_dst, i32 0, i32 1), align 8
   call void @MAYALIAS(ptr noundef %7, ptr noundef @g1)
   %8 = load ptr, ptr getelementptr inbounds nuw (%struct.D, ptr @bcopy_src, i32 0, i32 1), align 8
   call void @NOALIAS(ptr noundef %8, ptr noundef @g2)
+  store ptr @g1, ptr @gp, align 8
+  call void @llvm.memcpy.p0.p0.i64(ptr align 16 %g_table, ptr align 16 @__const.main.g_table, i64 32, i1 false)
+  %arrayidx = getelementptr inbounds [2 x %struct.Outer], ptr %g_table, i64 0, i64 1
+  %dptr = getelementptr inbounds nuw %struct.Outer, ptr %arrayidx, i32 0, i32 1
+  %9 = load ptr, ptr %dptr, align 8
+  call void @MAYALIAS(ptr noundef %9, ptr noundef @gp)
+  call void @llvm.memset.p0.i64(ptr align 8 %src, i8 0, i64 16, i1 false)
+  %p = getelementptr inbounds nuw %struct.S, ptr %src, i32 0, i32 2
+  store ptr @gp, ptr %p, align 8
+  call void @llvm.memcpy.p0.p0.i64(ptr align 8 %dst, ptr align 8 %src, i64 16, i1 false)
+  %p2 = getelementptr inbounds nuw %struct.D, ptr %dst, i32 0, i32 1
+  %10 = load ptr, ptr %p2, align 8
+  call void @MAYALIAS(ptr noundef %10, ptr noundef @gp)
   ret i32 0
 }
 
@@ -208,14 +228,18 @@ declare ptr @memccpy(ptr noundef, ptr noundef, i32 noundef, i64 noundef) #5
 ; Function Attrs: nounwind
 declare void @bcopy(ptr noundef, ptr noundef, i64 noundef) #5
 
+; Function Attrs: nocallback nofree nounwind willreturn memory(argmem: write)
+declare void @llvm.memset.p0.i64(ptr writeonly captures(none), i8, i64, i1 immarg) #6
+
 attributes #0 = { noinline nounwind optnone uwtable "frame-pointer"="all" "min-legal-vector-width"="0" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
 attributes #1 = { "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
 attributes #2 = { noinline nounwind optnone uwtable "frame-pointer"="all" "min-legal-vector-width"="0" "no-builtin-bcopy" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
 attributes #3 = { nocallback nofree nounwind willreturn memory(argmem: readwrite) }
 attributes #4 = { nounwind willreturn memory(read) "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
 attributes #5 = { nounwind "frame-pointer"="all" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "target-cpu"="x86-64" "target-features"="+cmov,+cx8,+fxsr,+mmx,+sse,+sse2,+x87" "tune-cpu"="generic" }
-attributes #6 = { nounwind willreturn memory(read) }
-attributes #7 = { nounwind }
+attributes #6 = { nocallback nofree nounwind willreturn memory(argmem: write) }
+attributes #7 = { nounwind willreturn memory(read) }
+attributes #8 = { nounwind }
 
 !llvm.module.flags = !{!0, !1, !2, !3, !4}
 !llvm.ident = !{!5}
