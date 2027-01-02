@@ -1,10 +1,10 @@
-Start testing: Dec 14 22:29 UTC
+Start testing: Jan 01 13:57 UTC
 ----------------------------------------------------------
-1624/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
-1624/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
+1660/3031 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
+1660/3031 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/dc.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" start time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" start time: Jan 01 13:57 UTC
 Output:
 ----------------------------------------------------------
 
@@ -21,28 +21,28 @@ CopysNum            349
 FIObjNum            161
 FSObjNum            612
 FunctionObjs        152
-GepsNum             970
+GepsNum             958
 GlobalObjs          33
 HeapObjs            43
 IndCallSites        23
-LoadsNum            2694
+LoadsNum            2688
 MaxStructSize       18
 NonPtrObj           469
 ReturnsNum          228
 StackObjs           545
-StoresNum           1219
+StoresNum           1213
 TotalCallSite       700
 TotalFieldObjects   111
 TotalObjects        885
-TotalPTASVFStmts    4221
-TotalPointers       9565
-TotalSVFStmts       8876
+TotalPTASVFStmts    4197
+TotalPointers       9547
+TotalSVFStmts       8852
 VarArrayObj         9
 VarStructObj        57
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.02295
-PAGTime             0.050399
-SymbolTableTime     0.005025
+LLVMIRTime          0.023233
+PAGTime             0.048868
+SymbolTableTime     0.004936
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -59,83 +59,83 @@ TotalNode           152
 *********Andersen Pointer Analysis Stats***************
 ################ (program : dc.bc)###############
 ----------------Time and memory stats--------------------
-AvgIn/OutAddrEdge   0.205059
-AvgIn/OutCopyEdge   0.790521
-AvgIn/OutEdge       1.46095
-AvgIn/OutLoadEdge   0.35167
-AvgIn/OutStoreEdge  0.113703
-AvgPtsSetSize       0.991388
-AvgTopLvlPtsSize    2.56833
+AvgIn/OutAddrEdge   0.205817
+AvgIn/OutCopyEdge   0.789253
+AvgIn/OutEdge       1.45921
+AvgIn/OutLoadEdge   0.351491
+AvgIn/OutStoreEdge  0.112645
+AvgPtsSetSize       0.989647
+AvgTopLvlPtsSize    2.57026
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    11616
-MemoryUsageVmsize   11284
+MemoryUsageVmrss    11656
+MemoryUsageVmsize   11256
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.039734
+TotalTime           0.041381
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       918
-CopyProcessed       3902
-DummyFieldPtrs      32
+CopyProcessed       3903
+DummyFieldPtrs      30
 FieldObjs           111
-GepProcessed        1678
+GepProcessed        1658
 IndCallSites        23
 IndEdgeSolved       35
-LoadProcessed       2451
+LoadProcessed       2442
 LocalVarInRecur     42
 MaxInAddrEdge       1
 MaxInCopyEdge       46
-MaxInLoadEdge       81
+MaxInLoadEdge       78
 MaxInStoreEdge      4
-MaxNodesInSCC       255
+MaxNodesInSCC       250
 MaxOutAddrEdge      146
 MaxOutCopyEdge      362
 MaxOutLoadEdge      55
-MaxOutStoreEdge     92
+MaxOutStoreEdge     89
 MaxPtsSetSize       59
 MemObjects          885
-NodesInCycles       522
+NodesInCycles       517
 NullPointer         14
 NumOfAddrs          835
-NumOfCGEdge         5114
-NumOfCGNode         4170
-NumOfCopys          2345
+NumOfCGEdge         5085
+NumOfCGNode         4157
+NumOfCopys          2340
 NumOfFieldExpand    0
-NumOfGeps           874
-NumOfLoads          1432
+NumOfGeps           862
+NumOfLoads          1426
 NumOfSCCDetect      6
 NumOfSFRs           0
-NumOfStores         463
-NumOfValidNode      4072
-NumOfValidObjNode   755
-Pointers            9565
+NumOfStores         457
+NumOfValidNode      4057
+NumOfValidObjNode   754
+Pointers            9547
 PointsToBlkPtr      0
 PointsToConstPtr    0
 SolveIterations     6
-StoreProcessed      886
+StoreProcessed      868
 TotalCycleNum       37
 TotalObjects        885
 TotalPWCCycleNum    2
-TotalPointers       9565
+TotalPointers       9547
 #######################################################
 
 ****Persistent Points-To Cache Statistics: Andersen's analysis bitvector****
 ################ (program : dc.bc)###############
 UniquePointsToSets       1124
-TotalUnions              7859
-PropertyUnions           4325
+TotalUnions              7833
+PropertyUnions           4305
 UniqueUnions             228
-LookupUnions             2865
+LookupUnions             2859
 PreemptiveUnions         441
-TotalComplements         26153
-PropertyComplements      23540
+TotalComplements         26062
+PropertyComplements      23455
 UniqueComplements        71
-LookupComplements        2471
+LookupComplements        2465
 PreemptiveComplements    71
-TotalIntersections       3523
-PropertyIntersections    3381
+TotalIntersections       3499
+PropertyIntersections    3357
 UniqueIntersections      0
 LookupIntersections      0
 PreemptiveIntersections  142
@@ -144,44 +144,44 @@ PreemptiveIntersections  142
 *********Memory SSA Statistics***************
 ################ (program : dc.bc)###############
 ----------------Time and memory stats--------------------
-AverageRegSize      1.63111
-GenMUCHITime        0.003434
-GenRegionTime       0.013888
-InsertPHITime       0.000767
-SSARenameTime       0.002114
-TotalMSSATime       0.02054
+AverageRegSize      1.63393
+GenMUCHITime        0.003288
+GenRegionTime       0.012764
+InsertPHITime       0.000798
+SSARenameTime       0.002125
+TotalMSSATime       0.019309
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        247
-CSChiNode           1020
+CSChiNode           1019
 CSHasChi            382
 CSHasMu             499
-CSMuNode            1879
-FunEntryChi         799
+CSMuNode            1878
+FunEntryChi         796
 FunHasEntryChi      114
 FunHasRetMu         118
-FunRetMu            793
-LoadHasMu           1516
-LoadMuNode          1561
-MSSAPhi             1003
+FunRetMu            790
+LoadHasMu           1510
+LoadMuNode          1555
+MSSAPhi             1002
 MaxRegSize          55
-MemRegions          450
-StoreChiNode        548
-StoreHasChi         529
+MemRegions          448
+StoreChiNode        539
+StoreHasChi         523
 #######################################################
 
 *********SVFG Statistics***************
 ################ (program : dc.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.003605
-AvgWeight           1.56085
+ATNodeTime          0.003719
+AvgWeight           1.56098
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.007308
+ConnIndEdgeTime     0.007534
 OptTime             0
 TLNodeTime          0
-TotalTime           0.010918
+TotalTime           0.011258
 ----------------Numbers stats----------------------------
-ActualIn            1879
-ActualOut           1020
+ActualIn            1878
+ActualOut           1019
 ActualParam         893
 ActualRet           85
 Addr                918
@@ -191,27 +191,27 @@ AvgIndOutDeg        1
 AvgOutDegree        1
 Copy                46
 DirectCallEdge      591
-DirectEdge          5225
+DirectEdge          5195
 DirectRetEdge       85
-FormalIn            799
-FormalOut           793
+FormalIn            796
+FormalOut           790
 FormalParam         155
 FormalRet           19
-Gep                 970
-IndCallEdge         1963
-IndRetEdge          1081
-IndirectEdge        10115
-IndirectEdgeLabels  15788
-Load                1516
-MSSAPhi             1003
+Gep                 958
+IndCallEdge         1962
+IndRetEdge          1080
+IndirectEdge        10093
+IndirectEdgeLabels  15755
+Load                1510
+MSSAPhi             1002
 MaxInDegree         64
 MaxIndInDeg         64
 MaxIndOutDeg        83
 MaxOutDegree        83
 PHI                 20
-Store               543
-TotalEdge           15340
-TotalNode           10660
+Store               537
+TotalEdge           15288
+TotalNode           10627
 #######################################################
 Writing 'svfg_final.dot'...
 Writing 'fs_solved.dot'...
@@ -234,31 +234,31 @@ TotalNode           152
 ----------------Time and memory stats--------------------
 AddrTime            0
 AverageSCCSize      0
-AvgPtsSize          5.05241
-AvgTopLvlPtsSize    2.33136
-AvgVersionPtsSize   3.83759
+AvgPtsSize          5.0469
+AvgTopLvlPtsSize    2.33249
+AvgVersionPtsSize   3.83936
 CopyTime            0
 DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
 MemoryUsageVmrss    3676
-MemoryUsageVmsize   84224
+MemoryUsageVmsize   84220
 PhiTime             0
-PrelabelingTime     0.000491
+PrelabelingTime     0.00044
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.023139
+SolveTime           0.023735
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.08875
+TotalTime           0.091857
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.015939
+meldLabelingTime    0.016645
 ----------------Numbers stats----------------------------
 CopysNum            46
-DummyFieldPtrs      32
+DummyFieldPtrs      30
 FieldObjs           114
 IndEdgeSolved       35
 LocalVarInRecur     42
@@ -270,35 +270,35 @@ MaxVersionsForObj   0
 MemObjects          885
 NumOfNodesInSCC     0
 NumOfSCC            0
-Pointers            9565
+Pointers            9547
 ProcessedAParam     0
 ProcessedAddr       1836
 ProcessedCopy       123
 ProcessedFRet       0
-ProcessedGep        3942
-ProcessedLoad       8135
-ProcessedMSSANode   10988
+ProcessedGep        3902
+ProcessedLoad       8110
+ProcessedMSSANode   10970
 ProcessedPhi        72
-ProcessedStore      3189
+ProcessedStore      3155
 SolveIterations     2
-StoresNum           543
-StrongUpdates       433
+StoresNum           537
+StrongUpdates       432
 TotalEmptyVPts      0
-TotalExistingVPts   3682
-TotalNonEmptyVPts   3682
+TotalExistingVPts   3648
+TotalNonEmptyVPts   3648
 TotalObjects        885
-TotalPointers       9565
+TotalPointers       9547
 TotalSingleVObjs    0
-TotalVersions       5017
+TotalVersions       4974
 #######################################################
 
 ****Persistent Points-To Cache Statistics: flow-sensitive analysis bitvector****
 ################ (program : dc.bc)###############
 UniquePointsToSets       1080
-TotalUnions              36007
-PropertyUnions           26647
+TotalUnions              35839
+PropertyUnions           26501
 UniqueUnions             362
-LookupUnions             8448
+LookupUnions             8426
 PreemptiveUnions         550
 TotalComplements         0
 PropertyComplements      0
@@ -312,18 +312,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   0.38 sec
+Test time =   0.39 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" end time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" end time: Jan 01 13:57 UTC
 "diff-perf-cruxbc-small/test_cases_bc/crux-bc/dc.bc" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-1625/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
-1625/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
+1661/3031 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
+1661/3031 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/bc.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" start time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" start time: Jan 01 13:57 UTC
 Output:
 ----------------------------------------------------------
 
@@ -353,15 +353,15 @@ StoresNum           1951
 TotalCallSite       1145
 TotalFieldObjects   27
 TotalObjects        900
-TotalPTASVFStmts    6538
+TotalPTASVFStmts    6540
 TotalPointers       15440
 TotalSVFStmts       14441
 VarArrayObj         15
 VarStructObj        16
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.031739
-PAGTime             0.087962
-SymbolTableTime     0.008863
+LLVMIRTime          0.031775
+PAGTime             0.085224
+SymbolTableTime     0.009087
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -383,20 +383,20 @@ AvgIn/OutCopyEdge   0.801853
 AvgIn/OutEdge       1.5257
 AvgIn/OutLoadEdge   0.39781
 AvgIn/OutStoreEdge  0.114238
-AvgPtsSetSize       2.17503
-AvgTopLvlPtsSize    5.88788
+AvgPtsSetSize       2.17521
+AvgTopLvlPtsSize    5.88843
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    17964
-MemoryUsageVmsize   17636
+MemoryUsageVmrss    18028
+MemoryUsageVmsize   17672
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.076435
+TotalTime           0.078088
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       1351
-CopyProcessed       7260
+CopyProcessed       7261
 DummyFieldPtrs      40
 FieldObjs           27
 GepProcessed        2535
@@ -419,7 +419,7 @@ NodesInCycles       729
 NullPointer         38
 NumOfAddrs          1257
 NumOfCGEdge         7798
-NumOfCGNode         6018
+NumOfCGNode         6017
 NumOfCopys          3407
 NumOfFieldExpand    0
 NumOfGeps           1352
@@ -443,13 +443,13 @@ TotalPointers       15440
 ****Persistent Points-To Cache Statistics: Andersen's analysis bitvector****
 ################ (program : bc.bc)###############
 UniquePointsToSets       1340
-TotalUnions              15093
-PropertyUnions           8059
+TotalUnions              15094
+PropertyUnions           8060
 UniqueUnions             306
 LookupUnions             6141
 PreemptiveUnions         587
-TotalComplements         46081
-PropertyComplements      40063
+TotalComplements         46074
+PropertyComplements      40056
 UniqueComplements        224
 LookupComplements        5570
 PreemptiveComplements    224
@@ -464,11 +464,11 @@ PreemptiveIntersections  448
 ################ (program : bc.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      2.13488
-GenMUCHITime        0.005699
-GenRegionTime       0.024765
-InsertPHITime       0.001245
-SSARenameTime       0.003487
-TotalMSSATime       0.035618
+GenMUCHITime        0.00628
+GenRegionTime       0.024533
+InsertPHITime       0.001236
+SSARenameTime       0.003859
+TotalMSSATime       0.036387
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        387
 CSChiNode           1618
@@ -491,13 +491,13 @@ StoreHasChi         738
 *********SVFG Statistics***************
 ################ (program : bc.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.006013
+ATNodeTime          0.006157
 AvgWeight           2.7945
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.013165
+ConnIndEdgeTime     0.013547
 OptTime             0
 TLNodeTime          0
-TotalTime           0.019183
+TotalTime           0.019709
 ----------------Numbers stats----------------------------
 ActualIn            3364
 ActualOut           1618
@@ -561,20 +561,20 @@ DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    4648
+MemoryUsageVmrss    4644
 MemoryUsageVmsize   84116
 PhiTime             0
-PrelabelingTime     0.001217
+PrelabelingTime     0.000738
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.042513
+SolveTime           0.036759
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.205816
+TotalTime           0.19166
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.034569
+meldLabelingTime    0.034606
 ----------------Numbers stats----------------------------
 CopysNum            29
 DummyFieldPtrs      40
@@ -631,18 +631,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   0.77 sec
+Test time =   0.75 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" end time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" end time: Jan 01 13:57 UTC
 "diff-perf-cruxbc-small/test_cases_bc/crux-bc/bc.bc" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-1626/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
-1626/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
+1662/3031 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
+1662/3031 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/libbz2.so.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" start time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" start time: Jan 01 13:57 UTC
 Output:
 ----------------------------------------------------------
 
@@ -678,9 +678,9 @@ TotalSVFStmts       23867
 VarArrayObj         29
 VarStructObj        4
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.0424
-PAGTime             0.184097
-SymbolTableTime     0.007773
+LLVMIRTime          0.04148
+PAGTime             0.139777
+SymbolTableTime     0.007201
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -707,11 +707,11 @@ AvgTopLvlPtsSize    7.20544
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    27804
+MemoryUsageVmrss    27884
 MemoryUsageVmsize   27364
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.227976
+TotalTime           0.119299
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       867
@@ -783,11 +783,11 @@ PreemptiveIntersections  248
 ################ (program : libbz2.so.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      1.32955
-GenMUCHITime        0.006374
-GenRegionTime       0.01408
-InsertPHITime       0.000375
-SSARenameTime       0.003771
-TotalMSSATime       0.024828
+GenMUCHITime        0.004134
+GenRegionTime       0.012234
+InsertPHITime       0.000367
+SSARenameTime       0.003301
+TotalMSSATime       0.020238
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        156
 CSChiNode           63
@@ -810,13 +810,13 @@ StoreHasChi         288
 *********SVFG Statistics***************
 ################ (program : libbz2.so.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.001357
+ATNodeTime          0.000936
 AvgWeight           2.38006
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.004724
+ConnIndEdgeTime     0.003245
 OptTime             0
 TLNodeTime          0
-TotalTime           0.006087
+TotalTime           0.004186
 ----------------Numbers stats----------------------------
 ActualIn            222
 ActualOut           63
@@ -881,19 +881,19 @@ GepTime             0
 IndirectPropaTime   0
 LoadTime            0
 MemoryUsageVmrss    4760
-MemoryUsageVmsize   85140
+MemoryUsageVmsize   85144
 PhiTime             0
-PrelabelingTime     0.000424
+PrelabelingTime     0.000332
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.05343
+SolveTime           0.036905
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.492222
+TotalTime           0.459583
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.010628
+meldLabelingTime    0.010044
 ----------------Numbers stats----------------------------
 CopysNum            4
 DummyFieldPtrs      2
@@ -950,18 +950,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   1.57 sec
+Test time =   1.32 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" end time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" end time: Jan 01 13:57 UTC
 "diff-perf-cruxbc-small/test_cases_bc/crux-bc/libbz2.so.bc" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-1627/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
-1627/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
+1663/3031 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
+1663/3031 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/bunzip2.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" start time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" start time: Jan 01 13:57 UTC
 Output:
 ----------------------------------------------------------
 
@@ -997,9 +997,9 @@ TotalSVFStmts       26915
 VarArrayObj         43
 VarStructObj        16
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.048824
-PAGTime             0.217767
-SymbolTableTime     0.010161
+LLVMIRTime          0.045851
+PAGTime             0.180083
+SymbolTableTime     0.009665
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -1026,11 +1026,11 @@ AvgTopLvlPtsSize    11.4179
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    32804
-MemoryUsageVmsize   32440
+MemoryUsageVmrss    32868
+MemoryUsageVmsize   32396
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.262878
+TotalTime           0.165597
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       1272
@@ -1102,11 +1102,11 @@ PreemptiveIntersections  334
 ################ (program : bunzip2.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      1.67224
-GenMUCHITime        0.009095
-GenRegionTime       0.022146
-InsertPHITime       0.000743
-SSARenameTime       0.004959
-TotalMSSATime       0.037295
+GenMUCHITime        0.005887
+GenRegionTime       0.019595
+InsertPHITime       0.000698
+SSARenameTime       0.004212
+TotalMSSATime       0.030697
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        230
 CSChiNode           263
@@ -1129,13 +1129,13 @@ StoreHasChi         405
 *********SVFG Statistics***************
 ################ (program : bunzip2.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.003155
+ATNodeTime          0.002261
 AvgWeight           3.14076
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.009223
+ConnIndEdgeTime     0.005928
 OptTime             0
 TLNodeTime          0
-TotalTime           0.012384
+TotalTime           0.008193
 ----------------Numbers stats----------------------------
 ActualIn            699
 ActualOut           263
@@ -1199,20 +1199,20 @@ DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    5552
-MemoryUsageVmsize   85284
+MemoryUsageVmrss    5556
+MemoryUsageVmsize   85288
 PhiTime             0
-PrelabelingTime     0.000561
+PrelabelingTime     0.000496
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.088189
+SolveTime           0.060851
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           0.578575
+TotalTime           0.538089
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.021118
+meldLabelingTime    0.018986
 ----------------Numbers stats----------------------------
 CopysNum            13
 DummyFieldPtrs      16
@@ -1253,9 +1253,9 @@ TotalVersions       14364
 ################ (program : bunzip2.bc)###############
 UniquePointsToSets       1056
 TotalUnions              179678
-PropertyUnions           151152
+PropertyUnions           151174
 UniqueUnions             128
-LookupUnions             28196
+LookupUnions             28174
 PreemptiveUnions         202
 TotalComplements         0
 PropertyComplements      0
@@ -1269,18 +1269,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   1.83 sec
+Test time =   1.60 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" end time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" end time: Jan 01 13:57 UTC
 "diff-perf-cruxbc-small/test_cases_bc/crux-bc/bunzip2.bc" time elapsed: 00:00:01
 ----------------------------------------------------------
 
-1628/2971 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
-1628/2971 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
+1664/3031 Testing: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
+1664/3031 Test: diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-vfspta" "-dump-vfg" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/htop.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" start time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" start time: Jan 01 13:57 UTC
 Output:
 ----------------------------------------------------------
 vcall gep idx not constantint
@@ -1311,25 +1311,25 @@ StoresNum           5335
 TotalCallSite       2500
 TotalFieldObjects   900
 TotalObjects        3930
-TotalPTASVFStmts    19838
+TotalPTASVFStmts    19839
 TotalPointers       37306
 TotalSVFStmts       35701
 VarArrayObj         97
 VarStructObj        51
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.077213
-PAGTime             0.297321
-SymbolTableTime     0.021924
+LLVMIRTime          0.065156
+PAGTime             0.232322
+SymbolTableTime     0.019478
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
 ################ (program : htop.bc)###############
 ----------------Numbers stats----------------------------
-CalRetPairInCycle   847
+CalRetPairInCycle   880
 MaxNodeInCycle      114
 NodeInCycle         115
 TotalCycle          2
-TotalEdge           3557
+TotalEdge           3614
 TotalNode           548
 #######################################################
 
@@ -1337,48 +1337,48 @@ TotalNode           548
 ################ (program : htop.bc)###############
 ----------------Time and memory stats--------------------
 AvgIn/OutAddrEdge   0.214564
-AvgIn/OutCopyEdge   0.774406
-AvgIn/OutEdge       1.41211
+AvgIn/OutCopyEdge   0.774456
+AvgIn/OutEdge       1.41216
 AvgIn/OutLoadEdge   0.297914
 AvgIn/OutStoreEdge  0.125225
-AvgPtsSetSize       21.4861
-AvgTopLvlPtsSize    47.2146
+AvgPtsSetSize       21.4891
+AvgTopLvlPtsSize    47.222
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    84148
-MemoryUsageVmsize   83644
+MemoryUsageVmrss    84244
+MemoryUsageVmsize   83828
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           0.969235
+TotalTime           0.779099
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       4601
-CopyProcessed       21400
+CopyProcessed       21396
 DummyFieldPtrs      153
 FieldObjs           900
 GepProcessed        7004
 IndCallSites        46
-IndEdgeSolved       1101
+IndEdgeSolved       1158
 LoadProcessed       106781
 LocalVarInRecur     57
 MaxInAddrEdge       1
 MaxInCopyEdge       396
-MaxInLoadEdge       278
+MaxInLoadEdge       279
 MaxInStoreEdge      34
-MaxNodesInSCC       855
+MaxNodesInSCC       856
 MaxOutAddrEdge      1573
-MaxOutCopyEdge      1280
+MaxOutCopyEdge      1279
 MaxOutLoadEdge      352
 MaxOutStoreEdge     269
 MaxPtsSetSize       145
 MemObjects          3930
-NodesInCycles       1101
+NodesInCycles       1102
 NullPointer         492
 NumOfAddrs          4299
-NumOfCGEdge         23994
-NumOfCGNode         20432
-NumOfCopys          10120
+NumOfCGEdge         23995
+NumOfCGNode         20431
+NumOfCopys          10121
 NumOfFieldExpand    0
 NumOfGeps           5396
 NumOfLoads          5969
@@ -1401,20 +1401,20 @@ TotalPointers       37306
 ****Persistent Points-To Cache Statistics: Andersen's analysis bitvector****
 ################ (program : htop.bc)###############
 UniquePointsToSets       4623
-TotalUnions              36540
-PropertyUnions           30965
+TotalUnions              36537
+PropertyUnions           30962
 UniqueUnions             539
 LookupUnions             4078
 PreemptiveUnions         958
-TotalComplements         311884
-PropertyComplements      307097
+TotalComplements         311876
+PropertyComplements      307089
 UniqueComplements        348
 LookupComplements        4091
 PreemptiveComplements    348
-TotalIntersections       52762
-PropertyIntersections    52047
-UniqueIntersections      6
-LookupIntersections      9
+TotalIntersections       52811
+PropertyIntersections    52090
+UniqueIntersections      7
+LookupIntersections      14
 PreemptiveIntersections  700
 #######################################################
 
@@ -1422,21 +1422,21 @@ PreemptiveIntersections  700
 ################ (program : htop.bc)###############
 ----------------Time and memory stats--------------------
 AverageRegSize      3.78809
-GenMUCHITime        0.022773
-GenRegionTime       0.288301
-InsertPHITime       0.001992
-SSARenameTime       0.006351
-TotalMSSATime       0.320777
+GenMUCHITime        0.020466
+GenRegionTime       0.258021
+InsertPHITime       0.002012
+SSARenameTime       0.006622
+TotalMSSATime       0.288421
 ----------------Numbers stats----------------------------
 BBHasMSSAPhi        464
-CSChiNode           1873
-CSHasChi            885
-CSHasMu             1071
-CSMuNode            3138
-FunEntryChi         2306
+CSChiNode           1876
+CSHasChi            886
+CSHasMu             1072
+CSMuNode            3146
+FunEntryChi         2307
 FunHasEntryChi      416
 FunHasRetMu         420
-FunRetMu            2299
+FunRetMu            2300
 LoadHasMu           6182
 LoadMuNode          7096
 MSSAPhi             1379
@@ -1449,16 +1449,16 @@ StoreHasChi         1521
 *********SVFG Statistics***************
 ################ (program : htop.bc)###############
 ----------------Time and memory stats--------------------
-ATNodeTime          0.016081
-AvgWeight           13.9726
+ATNodeTime          0.014971
+AvgWeight           13.971
 ConnDirEdgeTime     0
-ConnIndEdgeTime     0.047035
+ConnIndEdgeTime     0.043859
 OptTime             0
 TLNodeTime          0
-TotalTime           0.063123
+TotalTime           0.058838
 ----------------Numbers stats----------------------------
-ActualIn            3138
-ActualOut           1873
+ActualIn            3146
+ActualOut           1876
 ActualParam         3225
 ActualRet           400
 Addr                4601
@@ -1470,15 +1470,15 @@ Copy                36
 DirectCallEdge      1759
 DirectEdge          22452
 DirectRetEdge       392
-FormalIn            2306
-FormalOut           2299
+FormalIn            2307
+FormalOut           2300
 FormalParam         602
 FormalRet           85
 Gep                 5496
 IndCallEdge         3224
 IndRetEdge          1937
-IndirectEdge        22442
-IndirectEdgeLabels  313572
+IndirectEdge        22451
+IndirectEdgeLabels  313664
 Load                6182
 MSSAPhi             1379
 MaxInDegree         145
@@ -1487,8 +1487,8 @@ MaxIndOutDeg        183
 MaxOutDegree        449
 PHI                 114
 Store               2568
-TotalEdge           44894
-TotalNode           34305
+TotalEdge           44903
+TotalNode           34318
 #######################################################
 Writing 'svfg_final.dot'...
 Writing 'fs_solved.dot'...
@@ -1496,13 +1496,13 @@ Writing 'fs_solved.dot'...
 *********PTACallGraph Stats (Flow-sensitive analysis)***************
 ################ (program : htop.bc)###############
 ----------------Numbers stats----------------------------
-CalRetPairInCycle   767
+CalRetPairInCycle   799
 FIObjNum            618
 FSObjNum            2412
 MaxNodeInCycle      113
 NodeInCycle         114
 TotalCycle          2
-TotalEdge           3405
+TotalEdge           3460
 TotalNode           548
 #######################################################
 
@@ -1511,33 +1511,33 @@ TotalNode           548
 ----------------Time and memory stats--------------------
 AddrTime            0
 AverageSCCSize      0
-AvgPtsSize          159.295
+AvgPtsSize          159.311
 AvgTopLvlPtsSize    39.9389
-AvgVersionPtsSize   94.7655
+AvgVersionPtsSize   94.7549
 CopyTime            0
 DirectPropaTime     0
 GepTime             0
 IndirectPropaTime   0
 LoadTime            0
-MemoryUsageVmrss    32776
-MemoryUsageVmsize   100312
+MemoryUsageVmrss    33120
+MemoryUsageVmsize   100636
 PhiTime             0
-PrelabelingTime     0.005594
+PrelabelingTime     0.003115
 ProcessTime         0
 PropagationTime     0
 SCCTime             0
-SolveTime           0.547755
+SolveTime           0.548645
 StoreTime           0
 Strong/WeakUpdTime  0
-TotalTime           1.47394
+TotalTime           1.46342
 UpdateCGTime        0
 VersionPropTime     0
-meldLabelingTime    0.329928
+meldLabelingTime    0.328569
 ----------------Numbers stats----------------------------
 CopysNum            36
 DummyFieldPtrs      153
 FieldObjs           900
-IndEdgeSolved       949
+IndEdgeSolved       1004
 LocalVarInRecur     671
 MaxPtsSize          139
 MaxSCCSize          1
@@ -1554,26 +1554,26 @@ ProcessedCopy       173
 ProcessedFRet       0
 ProcessedGep        25312
 ProcessedLoad       42894
-ProcessedMSSANode   32985
+ProcessedMSSANode   33024
 ProcessedPhi        601
 ProcessedStore      19181
 SolveIterations     3
 StoresNum           2568
 StrongUpdates       1440
 TotalEmptyVPts      0
-TotalExistingVPts   66278
-TotalNonEmptyVPts   66278
+TotalExistingVPts   66370
+TotalNonEmptyVPts   66370
 TotalObjects        3930
 TotalPointers       37306
 TotalSingleVObjs    0
-TotalVersions       78036
+TotalVersions       78153
 #######################################################
 
 ****Persistent Points-To Cache Statistics: flow-sensitive analysis bitvector****
 ################ (program : htop.bc)###############
 UniquePointsToSets       7361
-TotalUnions              961933
-PropertyUnions           824490
+TotalUnions              970932
+PropertyUnions           833489
 UniqueUnions             8576
 LookupUnions             116639
 PreemptiveUnions         12228
@@ -1589,18 +1589,18 @@ LookupIntersections      0
 PreemptiveIntersections  0
 #######################################################
 <end of output>
-Test time =   4.26 sec
+Test time =   3.93 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" end time: Dec 14 22:29 UTC
-"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" time elapsed: 00:00:04
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" end time: Jan 01 13:57 UTC
+"diff-perf-cruxbc-small/test_cases_bc/crux-bc/htop.bc" time elapsed: 00:00:03
 ----------------------------------------------------------
 
-1629/2971 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
-1629/2971 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
+1665/3031 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
+1665/3031 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-ander" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/libcurl.so.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" start time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" start time: Jan 01 13:57 UTC
 Output:
 ----------------------------------------------------------
 
@@ -1617,28 +1617,28 @@ CopysNum            4458
 FIObjNum            1892
 FSObjNum            7232
 FunctionObjs        1550
-GepsNum             28121
+GepsNum             26463
 GlobalObjs          78
 HeapObjs            297
 IndCallSites        1068
-LoadsNum            43335
+LoadsNum            42506
 MaxStructSize       458
 NonPtrObj           4983
 ReturnsNum          3096
 StackObjs           7199
-StoresNum           22618
+StoresNum           21789
 TotalCallSite       7146
-TotalFieldObjects   1166
-TotalObjects        10291
-TotalPTASVFStmts    82347
-TotalPointers       154978
-TotalSVFStmts       152794
+TotalFieldObjects   1159
+TotalObjects        10284
+TotalPTASVFStmts    79033
+TotalPointers       152491
+TotalSVFStmts       149478
 VarArrayObj         222
 VarStructObj        199
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.182667
-PAGTime             1.43664
-SymbolTableTime     0.068747
+LLVMIRTime          0.177628
+PAGTime             1.29042
+SymbolTableTime     0.065197
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -1655,100 +1655,100 @@ TotalNode           1550
 *********Andersen Pointer Analysis Stats***************
 ################ (program : libcurl.so.bc)###############
 ----------------Time and memory stats--------------------
-AvgIn/OutAddrEdge   0.147327
-AvgIn/OutCopyEdge   0.864107
-AvgIn/OutEdge       1.49422
-AvgIn/OutLoadEdge   0.365207
-AvgIn/OutStoreEdge  0.117579
-AvgPtsSetSize       53.234
-AvgTopLvlPtsSize    111.145
+AvgIn/OutAddrEdge   0.151165
+AvgIn/OutCopyEdge   0.861151
+AvgIn/OutEdge       1.48616
+AvgIn/OutLoadEdge   0.363961
+AvgIn/OutStoreEdge  0.109883
+AvgPtsSetSize       49.4257
+AvgTopLvlPtsSize    106.497
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    563512
-MemoryUsageVmsize   562844
+MemoryUsageVmrss    538736
+MemoryUsageVmsize   538008
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           9.39185
+TotalTime           8.23402
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       12172
-CopyProcessed       128671
-DummyFieldPtrs      532
-FieldObjs           1166
-GepProcessed        85816
+CopyProcessed       126827
+DummyFieldPtrs      530
+FieldObjs           1159
+GepProcessed        76208
 IndCallSites        1068
 IndEdgeSolved       1592
-LoadProcessed       1962624
+LoadProcessed       1220930
 LocalVarInRecur     220
 MaxInAddrEdge       1
-MaxInCopyEdge       1114
-MaxInLoadEdge       1899
+MaxInCopyEdge       1104
+MaxInLoadEdge       1091
 MaxInStoreEdge      299
-MaxNodesInSCC       3148
+MaxNodesInSCC       2340
 MaxOutAddrEdge      3336
 MaxOutCopyEdge      5341
 MaxOutLoadEdge      613
-MaxOutStoreEdge     1864
+MaxOutStoreEdge     1056
 MaxPtsSetSize       344
-MemObjects          10291
-NodesInCycles       4916
-NullPointer         5328
+MemObjects          10284
+NodesInCycles       4108
+NullPointer         5320
 NumOfAddrs          11648
-NumOfCGEdge         106488
-NumOfCGNode         80307
-NumOfCopys          40959
+NumOfCGEdge         102868
+NumOfCGNode         78322
+NumOfCopys          40655
 NumOfFieldExpand    0
-NumOfGeps           27359
-NumOfLoads          28874
+NumOfGeps           25701
+NumOfLoads          28045
 NumOfSCCDetect      16
 NumOfSFRs           0
-NumOfStores         9296
-NumOfValidNode      79062
-NumOfValidObjNode   8992
-Pointers            154978
+NumOfStores         8467
+NumOfValidNode      77055
+NumOfValidObjNode   8960
+Pointers            152491
 PointsToBlkPtr      0
-PointsToConstPtr    8789
+PointsToConstPtr    7176
 SolveIterations     16
-StoreProcessed      1407543
+StoreProcessed      658905
 TotalCycleNum       177
-TotalObjects        10291
+TotalObjects        10284
 TotalPWCCycleNum    31
-TotalPointers       154978
+TotalPointers       152491
 #######################################################
 
 ****Persistent Points-To Cache Statistics: Andersen's analysis bitvector****
 ################ (program : libcurl.so.bc)###############
-UniquePointsToSets       17621
-TotalUnions              258668
-PropertyUnions           81334
-UniqueUnions             5760
-LookupUnions             161541
-PreemptiveUnions         10033
-TotalComplements         1327505
-PropertyComplements      1165996
-UniqueComplements        5066
-LookupComplements        151382
-PreemptiveComplements    5061
-TotalIntersections       475768
-PropertyIntersections    455824
-UniqueIntersections      65
-LookupIntersections      9716
-PreemptiveIntersections  10163
+UniquePointsToSets       17548
+TotalUnions              245656
+PropertyUnions           77341
+UniqueUnions             5781
+LookupUnions             152442
+PreemptiveUnions         10092
+TotalComplements         1288317
+PropertyComplements      1136317
+UniqueComplements        4953
+LookupComplements        142099
+PreemptiveComplements    4948
+TotalIntersections       444671
+PropertyIntersections    424953
+UniqueIntersections      66
+LookupIntersections      9715
+PreemptiveIntersections  9937
 #######################################################
 <end of output>
-Test time =  13.01 sec
+Test time =  11.50 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" end time: Dec 14 22:29 UTC
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" time elapsed: 00:00:13
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" end time: Jan 01 13:58 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/libcurl.so.bc" time elapsed: 00:00:11
 ----------------------------------------------------------
 
-1630/2971 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
-1630/2971 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
+1666/3031 Testing: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
+1666/3031 Test: diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc
 Command: "/home/runner/work/SVF/SVF/Release-build/bin/wpa" "-ander" "/home/runner/work/SVF/SVF/Test-Suite/test_cases_bc/crux-bc/bash.bc"
 Directory: /home/runner/work/SVF/SVF/Release-build/bin
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" start time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" start time: Jan 01 13:58 UTC
 Output:
 ----------------------------------------------------------
 
@@ -1762,31 +1762,31 @@ ConstArrayObj       95
 ConstStructObj      36
 ConstantObj         0
 CopysNum            10344
-FIObjNum            2566
-FSObjNum            10356
+FIObjNum            2569
+FSObjNum            10353
 FunctionObjs        2368
-GepsNum             17481
+GepsNum             17448
 GlobalObjs          881
 HeapObjs            69
 IndCallSites        72
-LoadsNum            59356
+LoadsNum            59349
 MaxStructSize       24
 NonPtrObj           8141
 ReturnsNum          5696
 StackObjs           9604
-StoresNum           27225
+StoresNum           27218
 TotalCallSite       13546
-TotalFieldObjects   1331
-TotalObjects        14254
-TotalPTASVFStmts    86294
-TotalPointers       216275
-TotalSVFStmts       207923
+TotalFieldObjects   1297
+TotalObjects        14220
+TotalPTASVFStmts    86254
+TotalPointers       216235
+TotalSVFStmts       207876
 VarArrayObj         163
 VarStructObj        463
 ----------------Time and memory stats--------------------
-LLVMIRTime          0.414475
-PAGTime             2.13452
-SymbolTableTime     0.137717
+LLVMIRTime          0.379222
+PAGTime             1.93611
+SymbolTableTime     0.140104
 #######################################################
 
 *********PTACallGraph Stats (Andersen analysis)***************
@@ -1803,93 +1803,93 @@ TotalNode           2368
 *********Andersen Pointer Analysis Stats***************
 ################ (program : bash.bc)###############
 ----------------Time and memory stats--------------------
-AvgIn/OutAddrEdge   0.203731
-AvgIn/OutCopyEdge   0.731912
+AvgIn/OutAddrEdge   0.203989
+AvgIn/OutCopyEdge   0.730834
 AvgIn/OutEdge       1.45707
-AvgIn/OutLoadEdge   0.393609
-AvgIn/OutStoreEdge  0.127821
-AvgPtsSetSize       69.1789
-AvgTopLvlPtsSize    202.636
+AvgIn/OutLoadEdge   0.394165
+AvgIn/OutStoreEdge  0.128085
+AvgPtsSetSize       69.8046
+AvgTopLvlPtsSize    204.573
 CollapseTime        0
 CopyGepTime         0
 LoadStoreTime       0
-MemoryUsageVmrss    930456
-MemoryUsageVmsize   929704
+MemoryUsageVmrss    939684
+MemoryUsageVmsize   938900
 SCCDetectTime       0
 SCCMergeTime        0
-TotalTime           12.1417
+TotalTime           12.3179
 UpdateCGTime        0
 ----------------Numbers stats----------------------------
 AddrProcessed       17604
-CopyProcessed       127609
-DummyFieldPtrs      1135
-FieldObjs           1331
-GepProcessed        32880
+CopyProcessed       118251
+DummyFieldPtrs      1134
+FieldObjs           1297
+GepProcessed        23320
 IndCallSites        72
 IndEdgeSolved       1540
-LoadProcessed       1727060
-LocalVarInRecur     3372
+LoadProcessed       1648329
+LocalVarInRecur     3368
 MaxInAddrEdge       1
-MaxInCopyEdge       927
-MaxInLoadEdge       3249
+MaxInCopyEdge       966
+MaxInLoadEdge       3312
 MaxInStoreEdge      152
-MaxNodesInSCC       11933
+MaxNodesInSCC       12249
 MaxOutAddrEdge      4683
-MaxOutCopyEdge      13253
+MaxOutCopyEdge      13559
 MaxOutLoadEdge      300
-MaxOutStoreEdge     2856
-MaxPtsSetSize       342
-MemObjects          14254
-NodesInCycles       15032
-NullPointer         637
-NumOfAddrs          15059
-NumOfCGEdge         92642
-NumOfCGNode         74784
-NumOfCopys          37484
+MaxOutStoreEdge     2903
+MaxPtsSetSize       345
+MemObjects          14220
+NodesInCycles       15299
+NullPointer         650
+NumOfAddrs          15004
+NumOfCGEdge         92168
+NumOfCGNode         74405
+NumOfCopys          37174
 NumOfFieldExpand    0
-NumOfGeps           16616
-NumOfLoads          29094
-NumOfSCCDetect      9
+NumOfGeps           16581
+NumOfLoads          28992
+NumOfSCCDetect      10
 NumOfSFRs           0
-NumOfStores         9448
-NumOfValidNode      73916
-NumOfValidObjNode   10765
-Pointers            216275
+NumOfStores         9421
+NumOfValidNode      73553
+NumOfValidObjNode   10702
+Pointers            216235
 PointsToBlkPtr      0
-PointsToConstPtr    12456
-SolveIterations     9
-StoreProcessed      358747
-TotalCycleNum       350
-TotalObjects        14254
-TotalPWCCycleNum    29
-TotalPointers       216275
+PointsToConstPtr    12450
+SolveIterations     10
+StoreProcessed      327970
+TotalCycleNum       347
+TotalObjects        14220
+TotalPWCCycleNum    27
+TotalPointers       216235
 #######################################################
 
 ****Persistent Points-To Cache Statistics: Andersen's analysis bitvector****
 ################ (program : bash.bc)###############
-UniquePointsToSets       15566
-TotalUnions              196534
-PropertyUnions           133956
-UniqueUnions             1403
-LookupUnions             58541
-PreemptiveUnions         2634
-TotalComplements         695019
-PropertyComplements      640755
-UniqueComplements        464
-LookupComplements        53336
-PreemptiveComplements    464
-TotalIntersections       1145035
-PropertyIntersections    1144092
-UniqueIntersections      4
-LookupIntersections      8
-PreemptiveIntersections  931
+UniquePointsToSets       15591
+TotalUnions              177938
+PropertyUnions           146914
+UniqueUnions             1372
+LookupUnions             27076
+PreemptiveUnions         2576
+TotalComplements         768496
+PropertyComplements      744160
+UniqueComplements        478
+LookupComplements        23380
+PreemptiveComplements    478
+TotalIntersections       1149328
+PropertyIntersections    1147809
+UniqueIntersections      6
+LookupIntersections      552
+PreemptiveIntersections  961
 #######################################################
 <end of output>
-Test time =  17.61 sec
+Test time =  17.68 sec
 ----------------------------------------------------------
 Test Passed.
-"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" end time: Dec 14 22:29 UTC
+"diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" end time: Jan 01 13:58 UTC
 "diff-perf-cruxbc-big/test_cases_bc/crux-bc/bash.bc" time elapsed: 00:00:17
 ----------------------------------------------------------
 
-End testing: Dec 14 22:29 UTC
+End testing: Jan 01 13:58 UTC
